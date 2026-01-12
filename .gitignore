@@ -1,0 +1,11 @@
+.gradle/
+build/
+.idea/
+.kotlin/
+*.iml
+.env
+out/
+gradle/
+gradlew
+gradlew.bat
+assets/
