@@ -1,7 +1,7 @@
 package message.api
 
-import java.awt.image.BufferedImage
-import java.io.File
+import java.awt.image.*
+import java.io.*
 
 interface MindustryProvider {
     val version: String
